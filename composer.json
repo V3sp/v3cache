@@ -11,7 +11,7 @@
         "predis/predis": "^3.7"
     },
     "require-dev": {
-        "cyclonedx/cyclonedx-php-composer": "^6.2",
+        "cyclonedx/cyclonedx-php-composer": "^7.0",
         "phpstan/phpstan": "^2.2",
         "phpunit/phpunit": "^10.0",
         "roave/security-advisories": "dev-latest",

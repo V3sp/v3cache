@@ -4,7 +4,8 @@
 
 | Version | PHP | Status |
 |---|---|---|
-| `0.2.x` | 8.3.37+ | Supported |
+| `0.3.x` | 8.3.37+ | Supported |
+| `0.2.x` | 8.3.37+ | End-of-life; no security backports |
 | `0.1.x` | 8.1+ | End-of-life; no security backports |
 
 PHP 8.1 is end-of-life and did not receive upstream fixes for

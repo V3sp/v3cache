@@ -5,11 +5,26 @@ All notable changes to this project are documented here. This project adheres to
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-21
+
+### Security
+
+- This release is primarily a security update. Bumped `predis/predis` from
+  `3.7.1` to `3.8.2` to remediate `GHSA-wv76-v8xg-gx83` /
+  `PKSA-2579-w4mt-p2q2` (quadratic RESP3 set parsing CPU DoS, PR #15).
+
 ### Changed
 
-- Updated `composer.lock` to patched releases (PHPUnit 10.5.67, PHPStan 2.3.7,
-  Predis 3.7.1, opis/json-schema 2.6.2) and added `safe.directory` for git in
-  Docker to avoid CI ownership errors.
+- Updated `composer.lock` to patched releases (PHPUnit 10.5.67,
+  opis/json-schema 2.6.2) and added `safe.directory` for git in Docker to
+  avoid CI ownership errors.
+- Updated `phpstan/phpstan` from 2.3.7 to 2.4.0 (#13).
+- Updated `cyclonedx/cyclonedx-php-composer` from 6.2.0 to 7.0.0 (#12).
+- Updated `squizlabs/php_codesniffer` from 3.13.6 to 4.0.4 (#2).
+- Updated `actions/checkout` from 4.4.0 to 7.0.1 (#5).
+- Updated `actions/upload-artifact` from 4.6.2 to 7.0.2 (#4).
+- Updated `gitleaks/gitleaks-action` from 2.3.9 to 3.0.0 (#1).
+- Updated `github/codeql-action/upload-sarif` from 3.39.1 to 4.39.6 (#14).
 
 ## [0.2.2] - 2026-11-21
 

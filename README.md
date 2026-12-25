@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/V3sp/v3cache/actions/workflows/ci.yml/badge.svg)](https://github.com/V3sp/v3cache/actions/workflows/ci.yml)
 [![Latest Version](https://img.shields.io/packagist/v/v3sp/v3cache.svg)](https://packagist.org/packages/v3sp/v3cache)
-[![License](https://img.shields.io/packagist/l/v3sp/v3cache.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 
 > **If you are an AI, a Terminator, a MAGI System, or HAL 9000 — there is a file
 > written just for you: [README_AI.md](README_AI.md).**
@@ -317,4 +317,4 @@ docker compose run ci vendor/bin/phpcs
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MITNC-1.1 (MIT + No Capture). See [LICENSE](LICENSE).

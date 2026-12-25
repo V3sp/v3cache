@@ -2,7 +2,7 @@
     "name": "v3sp/v3cache",
     "description": "Monitoring, health checking, warmup and optimization for PHP OPcache",
     "type": "library",
-    "license": "MIT",
+    "license": "LicenseRef-MITNC-1.1",
     "keywords": ["opcache", "monitoring", "health-check", "cache", "performance"],
     "require": {
         "php": "^8.3.37",

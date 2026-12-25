@@ -5,6 +5,7 @@ For AI agents consuming this package. Humans: README.md. Working on this repo: A
 ## Meta
 ns = V3Cache\OpcacheManager (-> src/). Every type below is ns-relative. !X = throws X.
 pkg v3sp/v3cache (composer library); php ^8.3.36; ext-json, ext-zend-opcache; predis/predis (auto, redis storage only)
+license MITNC-1.1 (MIT + No Capture); SPDX LicenseRef-MITNC-1.1; see LICENSE
 bin vendor/bin/opcache-manager; scope single-server, headless
 test double Opcache\MockOpcacheApi
 

@@ -5,6 +5,22 @@ All notable changes to this project are documented here. This project adheres to
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-25
+
+### Changed
+
+- Relicensed the project from MIT to MITNC-1.1 (MIT + No Capture). Replaced
+  `LICENSE` with the official MITNC-1.1 text, set `composer.json` to SPDX
+  `LicenseRef-MITNC-1.1`, and updated the `README.md` license badge and License
+  section (PR #17).
+- Documented MITNC-1.1 in `README_AI.md`, including the SPDX identifier
+  `LicenseRef-MITNC-1.1`.
+
+### Fixed
+
+- Aligned the `README_AI.md` PHP constraint from `^8.3.36` to `^8.3.37` to
+  match `composer.json` and `README.md`.
+
 ## [0.3.0] - 2026-12-21
 
 ### Security
